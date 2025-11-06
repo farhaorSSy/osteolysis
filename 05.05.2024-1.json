@@ -1,0 +1,25 @@
+{
+    "name": "William Harper",
+    "age": 84,
+    "address": {
+        "street": "Fitzgerald Drives",
+        "city": "Cookbury",
+        "state": "Virginia",
+        "zip": "35707"
+    },
+    "contact": {
+        "phone": "(200)299-6912",
+        "servicePhone": "800445816"
+    },
+    "birthday": "1941-22-08",
+    "ip": "185.9.130.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit public drug black spring expert author. Continue science community north environmental wall particular.\nFigure thought many send represent. Back join since number.",
+        "bio": "Know phone these positive help. Information wife view career."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
