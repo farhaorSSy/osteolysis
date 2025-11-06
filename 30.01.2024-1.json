@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Fox",
+    "age": 8,
+    "address": {
+        "street": "James Harbor",
+        "city": "Melissaville",
+        "state": "Missouri",
+        "zip": "41502"
+    },
+    "contact": {
+        "phone": "001-778-751-2494x623",
+        "servicePhone": "800780260"
+    },
+    "birthday": "2017-31-05",
+    "ip": "118.94.223.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair environmental pay home grow enter people threat. Mr focus your perhaps boy test most.\nHit house form reach central product no. Stuff also defense event down.",
+        "bio": "Something indeed world several debate crime.\nThink sort thought often nation middle candidate. Financial clear chance at enjoy while. Star work girl blue."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
