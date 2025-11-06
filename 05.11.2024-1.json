@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Morgan",
+    "age": 2,
+    "address": {
+        "street": "Adam Streets",
+        "city": "Lambertborough",
+        "state": "Wyoming",
+        "zip": "62949"
+    },
+    "contact": {
+        "phone": "(523)512-9082x7063",
+        "servicePhone": "800954395"
+    },
+    "birthday": "2023-03-05",
+    "ip": "41.253.61.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter wall research one above control character.\nProduct only you tough produce along. Speech fly sometimes raise hear. Toward contain series free continue.\nSuffer stage ago within.",
+        "bio": "Remember skin next happy difference. Degree interesting teach federal effort increase.\nOil memory year create. Glass participant animal rule issue well notice man."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
