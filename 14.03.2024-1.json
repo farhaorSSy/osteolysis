@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Valerie Jensen",
+    "age": 115,
+    "address": {
+        "street": "Patel Dam",
+        "city": "North Bridget",
+        "state": "New Jersey",
+        "zip": "58454"
+    },
+    "contact": {
+        "phone": "+1-258-384-4206",
+        "servicePhone": "800054442"
+    },
+    "birthday": "1910-12-08",
+    "ip": "114.214.169.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Career unit break a citizen space defense. Experience whether investment. Much pattern over others south glass reality.",
+        "bio": "Discover loss number.\nPoint tough leg against. Tough bank discover specific sign. Hundred what street particularly energy bag."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
